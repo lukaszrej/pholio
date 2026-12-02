@@ -2,8 +2,7 @@ import { test, expect } from "@playwright/test";
 import { createClient } from "@supabase/supabase-js";
 
 // Seed test — the model every generated E2E test in this project is built
-// from. See CLAUDE.md's E2E hard rules and .claude/skills/e2e for the
-// conventions this demonstrates:
+// from. Conventions it demonstrates:
 //   - getByRole as the default locator (never CSS/XPath/DOM structure)
 //   - waiting for state (toBeVisible / not.toBeVisible), never page.waitForTimeout()
 //   - a unique identifier (timestamp) in test data so parallel/re-runs don't collide

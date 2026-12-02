@@ -273,8 +273,8 @@ E2E and integration runs both read `.env.test`, which should point at your local
 `supabase start` instance — never at a production project.
 
 > Writing new E2E tests? Use `getByRole` / `getByLabel` / `getByText`, never CSS or XPath;
-> never `page.waitForTimeout()` — wait on state instead. See `CLAUDE.md` and the
-> `/e2e` workflow.
+> never `page.waitForTimeout()` — wait on state instead. `tests/e2e/seed.spec.ts` is the
+> reference test to copy from.
 
 ## Deployment
 
